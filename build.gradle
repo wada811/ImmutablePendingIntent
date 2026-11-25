@@ -1,8 +1,8 @@
 buildscript {
     ext {
-        agpVersion = "7.4.2"
+        agpVersion = "9.5.3"
         kotlinVersion = "1.8.21"
-        lintVersion = "30.4.2"
+        lintVersion = "32.5.3"
     }
 }
 
